@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "set $ P $ of $ n $ points in the plane",
+      "id": "plane",
+      "lean_fragment": "∀ P : Finset (ℝ × ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "not all collinear",
+      "id": "noncollinear",
+      "lean_fragment": "¬ Collinear ℝ (P : Set (ℝ × ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "there is a point in $ P $",
+      "id": "point",
+      "lean_fragment": "∃ p ∈ P",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "lines determined by $ P $",
+      "id": "lines",
+      "lean_fragment": "∃ q ∈ P, q ≠ p ∧ L = affineSpan ℝ ({p, q} : Set (ℝ × ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "lines determined by $ P $",
+      "id": "distinct",
+      "lean_fragment": "}).ncard : ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at least $ \\frac{n}{c} $",
+      "id": "bound",
+      "lean_fragment": "(P.card : ℝ) / 3 ≤",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ c=3 $",
+      "id": "denominator",
+      "lean_fragment": "(P.card : ℝ) / 3",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-775b124a89905708d45d158ce5de6c33aba389da",
+  "reading": {
+    "en": {
+      "contribution": "The theorem guarantees a point incident to at least one third as many lines as there are points.",
+      "credit": "David Wood credits Zeye Han with this improvement over the earlier bound of Michael S. Payne and David R. Wood. Han’s Theorem 10 rounds the third up and adds one more line.",
+      "motivation": "When several points lie on a single line, counting the other points can overestimate how many distinct lines pass through a chosen point. How large a count can always be guaranteed?",
+      "statement": "Every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/3$ distinct lines determined by $P$.",
+      "title": "Han's one-third bound for lines through a point"
+    },
+    "zh": {
+      "contribution": "这个已知界保证有一点所经过的直线数至少达到点数的三分之一。",
+      "credit": "David Wood 将对 Michael S. Payne 和 David R. Wood 原有下界的这一改进归于 Zeye Han。Han 的期刊版定理 10 还将点数的三分之一向上取整，再多加一条直线。",
+      "motivation": "多个点可能位于同一直线上。选取一个点后，至少能保证有多少条不同的连线经过它？",
+      "statement": "实平面上任意不全共线的 $n$ 个点组成的集合 $P$ 中，必有一点至少在 $n/3$ 条由 $P$ 确定的不同直线上。",
+      "title": "Han 关于过一点直线数的三分之一界"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-190149-D3E3-HanOneThirdBoundForLinesThroughAPoint",
+  "review_scope": {
+    "boundary_cases": "Sets of size at most two are collinear. Any number of points may share a line as long as some point lies off it.",
+    "correspondence": {
+      "conclusion": "Some point lies on at least one third as many determined lines as there are points.",
+      "correspondence": "Every determined line through the chosen point contains a second point of the set. Conversely, each such pair spans a determined line through the chosen point. Set cardinality removes repeated spans.",
+      "definitions": "For the selected point and each different point, take their affine span. These spans form a finite set because the second point ranges over a finite set. Its cardinality counts each distinct line once.",
+      "hypotheses": "A line is determined by the set when it contains two distinct points of the set. All points on the same straight line give only one line through the selected point.",
+      "reviewer": "site-review-TS6col04AQFdnSZEn2brp-1TkcMfy83VG8z_6fX787o",
+      "scope": "The target retains the wording of the Garden. Han’s Theorem 10 in the journal has the same hypotheses and a stronger rounded lower bound.",
+      "source_statement": "Every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/3$ distinct lines determined by $P$."
+    },
+    "dependencies": "Finite sets, collinearity, affine spans of two distinct points and cardinalities of finite sets of lines.",
+    "domains": "Finite sets of points in the real affine plane, represented by pairs of real numbers.",
+    "nonvacuity": "Three vertices of a nondegenerate triangle give an admissible set.",
+    "preparer": "site-publication-775b124a89905708d45d158ce5de6c33aba389da",
+    "reviewer": "site-review-TS6col04AQFdnSZEn2brp-1TkcMfy83VG8z_6fX787o",
+    "source_sha256": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55",
+    "target_digest": "7ecb64ef9f5a550bc22423df2a3703caff42f42e80a1e353adbe74adc52ad41f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zeye Han"
+    ],
+    "locator": "Dirac's Conjecture, discussion, last sentence by reference to the preceding bound",
+    "path": "README.md",
+    "prior_credit": "David Wood credits Zeye Han with this improvement over the earlier bound of Michael S. Payne and David R. Wood. Han’s Theorem 10 rounds the third up and adds one more line.",
+    "revision": "775b124a89905708d45d158ce5de6c33aba389da",
+    "sha256": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55"
+  },
+  "source_digest": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55",
+  "sources": {
+    "README.md": {
+      "sha256": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional\nimport Mathlib.Data.Set.Card\nimport Mathlib.Basic.Real.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∀ P : Finset (ℝ × ℝ), ¬ Collinear ℝ (P : Set (ℝ × ℝ)) →\n    ∃ p ∈ P, (P.card : ℝ) / 3 ≤\n      (({L : AffineSubspace ℝ (ℝ × ℝ) |\n        ∃ q ∈ P, q ≠ p ∧ L = affineSpan ℝ ({p, q} : Set (ℝ × ℝ))}).ncard : ℝ)\n",
+    "state": "preparing",
+    "target_digest": "7ecb64ef9f5a550bc22423df2a3703caff42f42e80a1e353adbe74adc52ad41f"
+  },
+  "target_id": "proposition"
+}
