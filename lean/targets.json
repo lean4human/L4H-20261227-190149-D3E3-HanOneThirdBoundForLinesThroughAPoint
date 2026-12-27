@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7ecb64ef9f5a550bc22423df2a3703caff42f42e80a1e353adbe74adc52ad41f",
-      "source": {
-        "revision": "775b124a89905708d45d158ce5de6c33aba389da",
-        "path": "README.md",
-        "sha256": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55",
-        "authors": [
-          "Zeye Han"
-        ],
-        "locator": "Dirac's Conjecture, discussion, last sentence by reference to the preceding bound",
-        "prior_credit": "David Wood credits Zeye Han with this improvement over the earlier bound of Michael S. Payne and David R. Wood. Han’s Theorem 10 rounds the third up and adds one more line."
-      },
       "reading": {
         "en": {
           "statement": "Every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/3$ distinct lines determined by $P$.",
@@ -35,7 +23,43 @@
           "title": "Han 关于过一点直线数的三分之一界",
           "value": "这个已知界保证有一点所经过的直线数至少达到点数的三分之一。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Sets of size at most two are collinear. Any number of points may share a line as long as some point lies off it.",
+        "correspondence": {
+          "conclusion": "Some point lies on at least one third as many determined lines as there are points.",
+          "correspondence": "Every determined line through the chosen point contains a second point of the set. Conversely, each such pair spans a determined line through the chosen point. Set cardinality removes repeated spans.",
+          "definitions": "For the selected point and each different point, take their affine span. These spans form a finite set because the second point ranges over a finite set. Its cardinality counts each distinct line once.",
+          "hypotheses": "A line is determined by the set when it contains two distinct points of the set. All points on the same straight line give only one line through the selected point.",
+          "reviewer": "site-review-TS6col04AQFdnSZEn2brp-1TkcMfy83VG8z_6fX787o",
+          "scope": "The target retains the wording of the Garden. Han’s Theorem 10 in the journal has the same hypotheses and a stronger rounded lower bound.",
+          "source_statement": "Every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/3$ distinct lines determined by $P$."
+        },
+        "dependencies": "Finite sets, collinearity, affine spans of two distinct points and cardinalities of finite sets of lines.",
+        "domains": "Finite sets of points in the real affine plane, represented by pairs of real numbers.",
+        "evidence": {
+          "audit_sha256": "7e2a586a9fec98ce00935d77395a86eee32735d2bcd3b6c3fbfad1dd6c12efc5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fcda00f3bec01ebc0527932d897a660f8b36161ff1e11cf7c31b5330d9731611"
+        },
+        "nonvacuity": "Three vertices of a nondegenerate triangle give an admissible set.",
+        "preparer": "site-publication-775b124a89905708d45d158ce5de6c33aba389da",
+        "reviewer": "site-review-TS6col04AQFdnSZEn2brp-1TkcMfy83VG8z_6fX787o",
+        "source_sha256": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55",
+        "target_digest": "7ecb64ef9f5a550bc22423df2a3703caff42f42e80a1e353adbe74adc52ad41f"
+      },
+      "source": {
+        "authors": [
+          "Zeye Han"
+        ],
+        "locator": "Dirac's Conjecture, discussion, last sentence by reference to the preceding bound",
+        "path": "README.md",
+        "prior_credit": "David Wood credits Zeye Han with this improvement over the earlier bound of Michael S. Payne and David R. Wood. Han’s Theorem 10 rounds the third up and adds one more line.",
+        "revision": "775b124a89905708d45d158ce5de6c33aba389da",
+        "sha256": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55"
+      },
+      "state": "ready",
+      "target_digest": "7ecb64ef9f5a550bc22423df2a3703caff42f42e80a1e353adbe74adc52ad41f"
     }
   }
 }
