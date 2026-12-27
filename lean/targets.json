@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-190149-D3E3-HanOneThirdBoundForLinesThroughAPoint",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7ecb64ef9f5a550bc22423df2a3703caff42f42e80a1e353adbe74adc52ad41f",
+      "source": {
+        "revision": "775b124a89905708d45d158ce5de6c33aba389da",
+        "path": "README.md",
+        "sha256": "d5f68d51daff2892b8f4bb27f2204c66c507c9b87214280740cffda084802b55",
+        "authors": [
+          "Zeye Han"
+        ],
+        "locator": "Dirac's Conjecture, discussion, last sentence by reference to the preceding bound",
+        "prior_credit": "David Wood credits Zeye Han with this improvement over the earlier bound of Michael S. Payne and David R. Wood. Han’s Theorem 10 rounds the third up and adds one more line."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every finite set $P$ of $n$ points in the real plane, not all collinear, contains a point incident to at least $n/3$ distinct lines determined by $P$.",
+          "title": "Han's one-third bound for lines through a point",
+          "value": "The theorem guarantees a point incident to at least one third as many lines as there are points."
+        },
+        "zh": {
+          "statement": "实平面上任意不全共线的 $n$ 个点组成的集合 $P$ 中，必有一点至少在 $n/3$ 条由 $P$ 确定的不同直线上。",
+          "title": "Han 关于过一点直线数的三分之一界",
+          "value": "这个已知界保证有一点所经过的直线数至少达到点数的三分之一。"
+        }
+      }
+    }
+  }
 }
